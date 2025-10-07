@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+
+<!-- Mirrored from istgahedandan.ir/rahmani/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 08 Dec 2023 17:59:56 GMT -->
+<head>
+
+    <title>Resume Kar</title>
+    <!--meta tag-->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--style-->
+    <link href="static/style.css" rel="stylesheet">
+    <!--bootstrap css-->
+    <link href="static/bootstrap-5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!--fontawesome css-->
+    <link href="static/fontawesome/css/all.min.css" rel="stylesheet">
+
+</head>
+
+
+<body dir="rtl">
+    <section class="container mt-4 mb-4">
+        <div class="row">
+
+            <!----sidebar / سایدبار---->
+            <div class="sidebar d-none d-md-block col-md-2 m-2 p-0">
+
+                <!--img / عکس-->
+
+                <!--navbar / نوار ناوبری-->
+                <div class="navbar-div mb-3">
+                    <div class="img-div mb-3">
+                        <img src="static/photo/user.jpg" width="100%">
+                    </div>
+
+                    <ul>
+
+                        <div class="d-flex div-menu active-menu" onclick="activePage('#about')">
+                            <i class="fa fa-user"></i>
+                            <li> about me </li>
+                        </div>
+
+                        <div class="d-flex div-menu" onclick="activePage('#resume')">
+                            <i class="fa-solid fa-file-lines"></i>
+                            <li> resume me </li>
+                        </div>
+
+                        <div class="d-flex div-menu" onclick="activePage('#service')">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <li> service </li>
+                        </div>
+
+                        <div class="d-flex div-menu" onclick="activePage('#project')">
+                            <i class="fa-solid fa-cubes-stacked"></i>
+                            <li> portfolio </li>
+                        </div>
+
+                        <div class="d-flex div-menu" onclick="activePage('#blog')">
+                            <i class="fa-solid fa-file-pen"></i>
+                            <li> blog </li>
+                        </div>
+
+                        <div class="d-flex first-child-li div-menu" onclick="activePage('#call')">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <li> contact me </li>
+                        </div>
+
+                    </ul>
+                </div>
+
+                <!----setting / setting---->
+                <div class="setting-div">
+
+                    <ul>
+
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="d-flex collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#flush-collapseOne">
+                                <div>
+                                    <i class="fa fa-gear"></i>
+                                </div>
+                                <li> setting </li>
+                                <i class="fa-solid fa-angle-down down-up-d"></i>
+                            </div>
+                        </div>
+
+                        <!--color / color-->
+                        <div id="flush-collapseOne" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFlushExample">
+                            <div class="d-flex accordion-body div-color">
+                                <li>
+                                    <p> colors </p>
+                                    <button class="button-color-style orange" value="orange"> </button>
+                                    <button class="button-color-style purple" value="purple"> </button>
+                                    <button class="button-color-style gold" value="gold"> </button>
+                                    <button class="button-color-style red" value="red"> </button>
+                                    <button class="button-color-style blue" value="blue"> </button>
+                                    <button class="button-color-style green" value="green"> </button>
+                                </li>
+                            </div>
+
+
+                            <div class="d-flex accordion-body div-color">
+                                <li>
+                                    <p>  color hand </p>
+                                    <div class="d-flex mt-2 div-custom-color">
+                                        <p> color main </p>
+                                        <input type="color" oninput="getColorCodeOne(this.value)" class="custom-color">
+                                    </div>
+                                    <div class="d-flex mt-2 div-custom-color">
+                                        <p> color no </p>
+                                        <input type="color" oninput="getColorCodeTwo(this.value)" class="custom-color">
+                                    </div>
+                                </li>
+                            </div>
+
+                            <!--font / فونت-->
+                            {% comment %} <div class="accordion-body div-color">
+
+                                <div class="dropdown">
+                                    <button class="btn btn-secondary dropdown-toggle" type="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        chose fonts
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><button class="dropdown-item" value="vazir" style="font-family: 'Vazir';">
+                                                وزیر </button></li>
+                                        <li><button class="dropdown-item" value="IranSans"
+                                                style="font-family: 'IranSans';"> ایران سنس </button></li>
+                                        <li><button class="dropdown-item" value="Shabnam"
+                                                style="font-family: 'Shabnam';"> شبنم </button></li>
+                                        <li><button class="dropdown-item" value="Sahel" style="font-family: 'Sahel';">
+                                                ساحل </button></li>
+                                        <li><button class="dropdown-item" value="yekan" style="font-family: 'Yekan';">
+                                                یکان </button></li>
+                                        <li><button class="dropdown-item" value="Tanha" style="font-family: 'Tanha';">
+                                                تنها </button></li>
+                                    </ul>
+                                </div>
+
+                            </div> {% endcomment %}
+
+                            <!--RTL - right / راست چین - شب و روز-->
+                            <div class="mt-3 accordion-body">
+                                <li>
+                                    <div class="d-flex">
+                                        <div class="p-1 div-night">
+                                            <i class="fa fa-adjust night"></i>
+                                        </div>
+
+                                        <div class="p-1">
+                                            <button class="RTL-E"> LTR </button>
+                                        </div>
+                                    </div>
+                                </li>
+                            </div>
+
+                        </div>
+                    </ul>
+                </div>
+            </div>
+
+
+
+            <!--page / صفحه -->
+            <div class="page col m-2">
+
+
+                <!--header / سربرگ-->
+                <div class="header mb-3">
+                    <div class="row">
+
+                        <div class="col-12 col-lg-6 mb-3 mb-lg-0 name d-flex">
+                            <div>
+                                <h1>Mostafa Maghool</h1>
+                            </div>
+                            <div>
+                                <span> Backend developer </span>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 network">
+                            <div class="row">
+                                <div class="col-7">
+                                    <a href="#"><i class="fa-brands fa-instagram icon-instagram"></i></a>
+                                    <a href="#"><i class="fa-brands fa-facebook-f icon-facebook"></i></a>
+                                    <a href="#"><i class="fa-brands fa-twitter icon-twitter"></i></a>
+                                    <a href="#"><i class="fa-brands fa-pinterest-p icon-pinterest"></i></a>
+                                    <a href="en/index.html">EN</a>
+
+                                </div>
+                                <div class="col-5 div-resume-link Rtl-Ltr">
+                                    <a href="#" class="resume-link"> down resume </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!--about me / about me-->
+                <div class="about-me page-child active" id="about">
+
+                    <div class="row row-background-image">
+                        <div class="col-12 div-background-image">
+                            <img src="static/photo/bg-image.png" alt="#">
+                            
+                            <div class="div-about-me mt-4 mt-md-0">
+                                <h2> <span id="fixed-word"> </span> <span id="typing-text"> </span> </h2>
+                                <p id="typing-text-p"> online branding  </p>
+                                <a href="tel:09908041592" class="call-me"> contact me </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row ">
+
+                        <div class="col-12 mt-4 mt-md-0">
+
+                            <div class="row mt-4">
+                                <div class="about">
+                                    <h2> about <b> me </b> </h2>
+                                    <p>I don't just write code - I solve business problems with technology.
+
+                                        As a Backend Architect and Team Leader with 4 years of experience, I specialize in building robust, scalable backend systems that handle real traffic and drive real revenue. I've led technical teams at Codecup and delivered solutions that process [mention impressive metric like "0.5M+ requests daily" or "handle 10K+ concurrent users"].
+                                        
+                                        🔹 What I bring to your project:
+                                        • Scalable API Development (Node.js, Python, Django)
+                                        • Database Architecture & Optimization 
+                                        • System Design & Microservices
+                                        • Team Leadership & Technical Mentoring
+                                        • Problem-Solving Mindset
+                                        
+                                        I'm passionate about turning complex challenges into elegant, maintainable solutions. Whether you're a startup needing a technical partner or an established business looking to scale, I'm here to make it happen.
+                                        
+                                        Ready to build something amazing together? Let's connect! 👇
+                                    </p>
+                                </div>
+
+                                <h2 class="mt-4"> data <b> main </b> </h2>
+                                <div class="col-12 col-md-6 about">
+                                    
+                                    <ul>
+                                        <li>
+                                            born : <span> 2002 </span>
+                                        </li>
+                                        <li>
+                                            phone number : <span> 09908041592 </span>
+                                        </li>
+                                        <li>
+                                            from : <span> Iran , Mashad</span>
+                                        </li>
+                                        <li>
+                                            email: <span> info@example.com </span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-12 col-md-6 about">
+                                    <ul>
+                                        <li>
+                                            edocation: <span> bachelor </span>
+                                        </li>
+                                        <li>
+                                            status :  <span> single </span>
+                                        </li>
+                                        <li>
+                                            work : <span> freelancer </span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="row mt-4">
+
+                                    <div class="col-6 col-md about-number">
+                                        <div class="d-flex div-about-number">
+                                            <div>
+                                                <i class="fa-solid fa-list-check"></i>
+                                            </div>
+                                            <div>
+                                                <span class="counter"> 15 </span>
+                                            </div>
+                                        </div>
+                                        <p> done projects </p>
+                                    </div>
+
+                                    <div class="col-6 col-md about-number">
+                                        <div class="d-flex div-about-number">
+                                            <div>
+                                                </i><i class="fa-solid fa-user-group"></i>
+                                            </div>
+                                            <div>
+                                                <span class="counter"> 12 </span>
+                                            </div>
+                                        </div>
+                                        <p> customer </p>
+                                    </div>
+
+                                    <div class="col-6 col-md about-number">
+                                        <div class="d-flex div-about-number">
+                                            <div>
+                                                <i class="fa-solid fa-medal"></i>
+                                            </div>
+                                            <div>
+                                                <span class="counter"> 5 </span>
+                                            </div>
+                                        </div>
+                                        <p> gift </p>
+                                    </div>
+
+                                    <div class="col-6 col-md about-number">
+                                        <div class="d-flex div-about-number">
+                                            <div>
+                                                <i class="fa-solid fa-sitemap"></i>
+                                            </div>
+                                            <div>
+                                                <span class="counter"> ۸ </span>
+                                            </div>
+                                        </div>
+                                        <p> داme</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--my resume / resume me-->
+                <div class="my-resume page-child" id="resume">
+
+                    <div class="row">
+
+                        <div class="col-12 col-md-6">
+                            <h2> status <b>edocation</b> </h2>
+                            {% for resume in resumes|slice:":2" %}
+                            <div class="div-resume mt-3">
+                                <h3>{{ resume.title }}  -  {{ resume.date}}</h3>
+                                <p class="expertise">{{ resume.expert }}</p>
+                                <p class="description">{{ resume.description }}</p>
+                                <span class="date">{{ resume.date|date:"Y-m-d" }}</span>
+                            </div>
+                            {% endfor %}
+
+                        </div>
+
+                        <div class="col-12 col-md-6 mt-3 mt-md-0">
+                            <h2> status <b>work</b> </h2>
+
+                {% for resume in resumes|slice:"2:" %}
+                <div class="div-resume mt-3">
+                    <h3>{{ resume.title }}  -  {{ resume.date}}</h3>
+                    <p class="expertise">{{ resume.expert }}</p>
+                    <p class="description">{{ resume.description }}</p>
+                    <span class="date">{{ resume.date|date:"Y-m-d" }}</span>
+                </div>
+                {% endfor %}
+
+                        </div>
+                    </div>
+
+
+                    <div class="row mt-5">
+
+                        <div class="col-12 col-md-6 Skill">
+                            <h2> soft <b>Skill</b> </h2>
+
+                            <h6 class="mt-3"> backend developer </h6>
+                            <span class="Rtl-Ltr"> 95% </span>
+                            <div class="div-meter">
+                                <div style="width: 95%;"> </div>
+                            </div>
+
+                            <h6 class="mt-3"> API </h6>
+                            <span class="Rtl-Ltr"> 90% </span>
+                            <div class="div-meter">
+                                <div style="width: 90%;"> </div>
+                            </div>
+
+                            <h6 class="mt-3"> wordpress</h6>
+                            <span class="Rtl-Ltr"> 80% </span>
+                            <div class="div-meter">
+                                <div style="width: 80%;"> </div>
+                            </div>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 Skill mt-5 mt-md-0">
+                            <h2> programming <b>skils</b> </h2>
+
+                            <h6 class="mt-3"> HTML - CSS </h6>
+                            <span class="Rtl-Ltr"> 90% </span>
+                            <div class="div-meter">
+                                <div style="width: 90%;"> </div>
+                            </div>
+
+                            <h6 class="mt-3"> python </h6>
+                            <span class="Rtl-Ltr"> 95% </span>
+                            <div class="div-meter">
+                                <div style="width: 90%;"> </div>
+                            </div>
+
+                            <h6 class="mt-3"> PHP </h6>
+                            <span class="Rtl-Ltr"> 85% </span>
+                            <div class="div-meter">
+                                <div style="width: 85%;"> </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!--service / service-->
+                <div class="service page-child" id="service">
+
+                    <div class="row">
+
+                        <h2> service <b>me</b> </h2>
+                        <div class="col-12 col-md-6">
+
+                            <div class="div-service mt-3">
+                                <div class="row">
+                                    <div class="col-3 text-center">
+                                        <img src="static/photo/icon/icon-1.png" class="mw-100">
+                                    </div>
+                                    <div class="col-9 p-0">
+                                        <h3> programming </h3>
+                                        <p>                                                     🔹 What I bring to your project:
+                                            • Scalable API Development (Node.js, Python, Django)</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="div-service mt-3">
+                                <div class="row">
+                                    <div class="col-3 text-center">
+                                        <img src="static/photo/icon/icon-3.png" class="mw-100">
+                                    </div>
+                                    <div class="col-9 p-0">
+                                        <h3> website Design </h3>
+                                        <p>🔹 What I bring to your project:
+                                            • Scalable API Development (Node.js, Python, Django) </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <div class="div-service mt-3">
+                                <div class="row">
+                                    <div class="col-3 text-center">
+                                        <img src="static/photo/icon/icon-4.png" class="mw-100">
+                                    </div>
+                                    <div class="col-9 p-0">
+                                        <h3> automation </h3>
+                                        <p>... طراحان web میدانند</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="div-service mt-3">
+                                <div class="row">
+                                    <div class="col-3 text-center">
+                                        <img src="static/photo/icon/icon-2.png" class="mw-100">
+                                    </div>
+                                    <div class="col-9 p-0">
+                                        <h3> branding </h3>
+                                        <p>                                                    🔹 What I bring to your project:
+                                            • Scalable API Development (Node.js, Python, Django)
+                                            • Database Architecture & Optimization 
+                                            • System Design & Microservices
+                                            • Team Leadership & Technical Mentoring
+                                            • Problem-Solving Mindset
+</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row Customer mt-5 mw-100">
+                        <h2> few <b>customer</b> </h2>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_1.html" alt="logo">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_5.html" alt="logo">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_3.html" alt="logo">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_4.html" alt="logo">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_2.html" alt="logo">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <img src="static/photo/%c3%99%c2%85%c3%98%c2%b4%c3%98%c2%aa%c3%98%c2%b1%c3%9b%c2%8c%c3%98%c2%a7%c3%99%c2%86/client_6.html" alt="logo">
+                        </div>
+                    </div>
+
+                    <div class="row mt-5">
+                        <h2> feed <b>customer</b> </h2>
+                        <div class="col-12 col-md-6 mt-5">
+
+                            <div class="div-opinion mt-3">
+                                <div class="div-suer-photo">
+                                    <img src="static/photo/users/user-1.jpg">
+                                    <span> Mostafa Maghool </span>
+                                </div>
+                                <p>                                                    🔹 What I bring to your project:
+                                    • Scalable API Development (Node.js, Python, Django)
+                                    • Database Architecture & Optimization 
+                                    • System Design & Microservices
+                                    • Team Leadership & Technical Mentoring
+                                    • Problem-Solving Mindset
+</div>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 mt-5">
+
+                            <div class="div-opinion mt-3">
+                                <div class="div-suer-photo">
+                                    <img src="static/photo/users/user-2.jpg">
+                                    <span> Samir J </span>
+                                </div>
+                                <p>                                                     🔹 What I bring to your project:
+                                    • Scalable API Development (Node.js, Python, Django)
+                                    • Database Architecture & Optimization 
+                                    • System Design & Microservices
+                                    • Team Leadership & Technical Mentoring
+                                    • Problem-Solving Mindset
+</div>
+
+                        </div>
+                    </div>
+                    <div class="row mt-1">
+                        <div class="col-12 col-md-6 mt-5">
+
+                            <div class="div-opinion mt-3">
+                                <div class="div-suer-photo">
+                                    <img src="static/photo/users/user-3.jpg">
+                                    <span> R Rango </span>
+                                </div>
+                                <p>                                                    🔹 What I bring to your project:
+                                    • Scalable API Development (Node.js, Python, Django)
+                                    • Database Architecture & Optimization 
+                                    • System Design & Microservices
+                                    • Team Leadership & Technical Mentoring
+                                    • Problem-Solving Mindset
+</div>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 mt-5">
+
+                            <div class="div-opinion mt-3">
+                                <div class="div-suer-photo">
+                                    <img src="static/photo/users/user-4.jpg">
+                                    <span> Sad lango </span>
+                                </div>
+                                <p>📱                                                    🔹 What I bring to your project:
+                                    • Scalable API Development (Node.js, Python, Django)
+                                    • Database Architecture & Optimization 
+                                    • System Design & Microservices
+                                    • Team Leadership & Technical Mentoring
+                                    • Problem-Solving Mindset
+</div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--project / portfolio-->
+                <div class="project page-child" id="project">
+
+                    <h2> portfolio <b></b> </h2>
+                    <p>                                                     🔹 What I bring to your project:
+                        • Scalable API Development (Node.js, Python, Django)
+                        • Database Architecture & Optimization 
+                        • System Design & Microservices
+                        • Team Leadership & Technical Mentoring
+                        • Problem-Solving Mindset
+... </p>
+                    <div class="row mt-4 mw-100 m-auto">
+                        {%for portfolio in portfolios %}
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-programmer">
+                            <img src="{{portfolio.url.photo}}" class="mw-100" alt="project">
+                            <div></div>
+                            <span> {{portfolio.title}}</span>
+                            <p> Project Name : ... </p>
+                        </div>
+
+                        {%endfor%}
+
+                    </div>
+
+                    <div class="row mw-100 m-auto">
+
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-site">
+                            <img src="static/photo/progect/design%20website/design-website.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design site  </span>
+                            <p> Project Name : shop book</p>
+                        </div>
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-site">
+                            <img src="static/photo/progect/design%20website/design-website.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design site </span>
+                            <p> Project Name : shop perfume </p>
+                        </div>
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-site">
+                            <img src="static/photo/progect/design%20website/design-website.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design site </span>
+                            <p> Project Name : shop dress </p>
+                        </div>
+
+                    </div>
+
+                    <div class="row mw-100 m-auto">
+
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-graphic">
+                            <img src="static/photo/progect/graphic/graphic.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design web </span>
+                            <p> Project Name : perfume</p>
+                        </div>
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-graphic">
+                            <img src="static/photo/progect/graphic/graphic.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design wordpress </span>
+                            <p> Project Name : بنرهای site </p>
+                        </div>
+                        <div class="col-12 col-md project-div m-auto mb-3 m-md-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal-graphic">
+                            <img src="static/photo/progect/graphic/graphic.jpg" class="mw-100" alt="project">
+                            <div></div>
+                            <span> design site </span>
+                            <p> Project Name : site gym </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Modal-programmer -->
+                    <div class="modal fade" id="exampleModal-programmer" tabindex="-1"
+                        aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-xl">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Project Name :shop book</h1>
+                                    <button type="button" class="btn-close m-0" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body">
+                                    <div class="row">
+                                        <div class="col-12 col-md-5">
+                                            <img src="static/photo/progect/programmer/programmer-1.jpg" class="mw-100"
+                                                alt="project">
+                                        </div>
+                                        <div class="col-12 col-lg-7">
+                                            <h3 class="mt-3 mt-md-0"> توضیحات <b>project</b> </h3>
+                                            <ul>
+                                                <li class="mt-4"> نام نویسنده: <span> Mostafa Maghool</span> </li>
+                                                <li class="mt-3"> تاریخ شروع project: <span> ۱۴۰۱/۴/۱۸ </span> </li>
+                                                <li class="mt-3"> تاریخ اتمام project: <span> ۱۴۰۱/۵/۲۸ </span> </li>
+                                                <li class="mt-3"> لینک project: <span> <a href="#"> www.achar-ads.ir </a>
+                                                    </span> </li>
+                                                <li class="mt-3"> توضیحات تکمیلی: <span>
+                                                    I don't just write code - I solve business problems with technology.
+
+                                                    As a Backend Architect and Team Leader with 4 years of experience, I specialize in building robust, scalable backend systems that handle real traffic and drive real revenue. I've led technical teams at Codecup and delivered solutions that process [mention impressive metric like "0.5M+ requests daily" or "handle 10K+ concurrent users"].
+                                                    
+                                                    🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)
+                                                    • Database Architecture & Optimization 
+                                                    • System Design & Microservices
+                                                    • Team Leadership & Technical Mentoring
+                                                    • Problem-Solving Mindset
+                                                    
+                                                    I'm passionate about turning complex challenges into elegant, maintainable solutions. Whether you're a startup needing a technical partner or an established business looking to scale, I'm here to make it happen.
+                                                    
+                                                    Ready to build something amazing together? Let's connect! 👇    
+                                                </span> </li>
+                                                <button class="mt-5"> contact ما </button>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">بستن</button>
+                                    <a href="#"><button type="button">اشتراک گذاری</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modal-site -->
+                    <div class="modal fade" id="exampleModal-site" tabindex="-1" aria-labelledby="exampleModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-xl">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Project Name : shop perfume</h1>
+                                    <button type="button" class="btn-close m-0" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body">
+                                    <div class="row">
+                                        <div class="col-12 col-md-5">
+                                            <img src="static/photo/progect/design%20website/design-website.jpg" class="mw-100"
+                                                alt="project">
+                                        </div>
+                                        <div class="col-12 col-lg-7">
+                                            <h3 class="mt-3 mt-md-0"> توضیحات <b>project</b> </h3>
+                                            <ul>
+                                                <li class="mt-4"> نام طراح: <span> Mostafa Maghool</span> </li>
+                                                <li class="mt-3"> تاریخ شروع project: <span> ۱۴۰۲/۴/۲۸ </span> </li>
+                                                <li class="mt-3"> تاریخ اتمام project: <span> ۱۴۰۲/۵/۱۸ </span> </li>
+                                                <li class="mt-3"> لینک project: <span> <a href="#"> www.site.com </a>
+                                                    </span> </li>
+                                                <li class="mt-3"> describe <span> **توضیح project shop اینترنتی perfume**  
+
+                                                    project **shop اینترنتی perfume** یک پلتفرم تجارت الکترونیک است که به کاربران امکان **خرید آنلاین perfume و ادکلن** از برندهای متنوع را میدهد. این سیستم با تمرکز بر **تجربه کاربری جذاب** و **کارایی بالا** توسعه داده شده است.  
+                                                    
+                                                    ### **ویژگی‌های کلیدی project:**  
+                                                    
+                                                    I don't just write code - I solve business problems with technology.
+
+                                                    As a Backend Architect and Team Leader with 4 years of experience, I specialize in building robust, scalable backend systems that handle real traffic and drive real revenue. I've led technical teams at Codecup and delivered solutions that process [mention impressive metric like "0.5M+ requests daily" or "handle 10K+ concurrent users"].
+                                                    
+                                                    🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)
+                                                    • Database Architecture & Optimization 
+                                                    • System Design & Microservices
+                                                    • Team Leadership & Technical Mentoring
+                                                    • Problem-Solving Mindset
+                                                    
+                                                    I'm passionate about turning complex challenges into elegant, maintainable solutions. Whether you're a startup needing a technical partner or an established business looking to scale, I'm here to make it happen.
+                                                    
+                                                    Ready to build something amazing together? Let's connect! 👇                                                    
+                                                    #### **2. مدیریت shop (Backend , Admin Panel)**  
+                                                    🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)
+                                                    • Database Architecture & Optimization 
+                                                    • System Design & Microservices
+                                                    • Team Leadership & Technical Mentoring
+                                                    • Problem-Solving Mindset
+                                                    
+                                                    #### **3. سیستم پرداخت و ارسال**  
+                                                    🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)
+                                                    • Database Architecture & Optimization 
+                                                    • System Design & Microservices
+                                                    • Team Leadership & Technical Mentoring
+                                                    • Problem-Solving Mindset
+                                                    #### **4. اmeیت و بهینه‌سازی**  
+                                                    🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)
+                                                    • Database Architecture & Optimization 
+                                                    • System Design & Microservices
+                                                    • Team Leadership & Technical Mentoring
+                                                    • Problem-Solving Mindset
+                                                    ### **تکنولوژی‌های استفاده شده:**  
+                                                    - **Frontend**: React.js + Tailwind CSS  
+                                                    - **Backend**: Node.js (Express) + PostgreSQL  
+                                                    -</span> </li>
+                                                <button class="mt-5"> contact ما </button>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal"> X </button>
+                                    <a href="#"><button type="button">share</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modal-graphic -->
+                    <div class="modal fade" id="exampleModal-graphic" tabindex="-1" aria-labelledby="exampleModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-xl">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Project Name : shop dress</h1>
+                                    <button type="button" class="btn-close m-0" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body">
+                                    <div class="row">
+                                        <div class="col-12 col-md-5">
+                                            <img src="static/photo/progect/graphic/graphic.jpg" class="mw-100" alt="project">
+                                        </div>
+                                        <div class="col-12 col-lg-7">
+                                            <h3 class="mt-3 mt-md-0"> توضیحات <b>project</b> </h3>
+                                            <ul>
+                                                <li class="mt-4"> name: <span> Mostafa Maghool</span> </li>
+                                                <li class="mt-3"> start project: <span> 2024 </span> </li>
+                                                <li class="mt-3"> end project: <span> 2024 </span> </li>
+                                                <li class="mt-3"> link project: <span> <a href="#"> www.site.com </a>
+                                                    </span> </li>
+                                                <li class="mt-3"> describe: <span>🔹 What I bring to your project:
+                                                    • Scalable API Development (Node.js, Python, Django)</span> </li>
+                                                <button class="mt-5"> contact  </button>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal"> X </button>
+                                    <a href="#"><button type="button">share</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+                <!--blog / مقالات-->
+                <div class="blog page-child" id="blog">
+
+                    <h2> article <b>site</b> </h2>
+                    <p> 🔹 What I bring to your project:
+                        • Scalable API Development (Node.js, Python, Django)... </p>
+                    <div class="row mt-4 mw-100 m-auto">
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-1.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3> what seo? </h3>
+                                    </a>
+                                    <p> 🔹 What I bring to your project:
+                                        • Scalable API Development (Node.js, Python, Django)</p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-1.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3>AI & LLM</h3>
+                                    </a>
+                                    <p>ai is a why use LLM ...</p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-1.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3>SEO is :</h3>
+                                    </a>
+                                    <p> SEO is search engine Optimization</p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="row mw-100 m-auto">
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-2.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3> branding</h3>
+                                    </a>
+                                    <p> 🔹 What I bring to your project:
+                                        • Scalable API Development (Node.js, Python, Django) </p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-2.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3> about web3</h3>
+                                    </a>
+                                    <p>🔹 What I bring to your project:
+                                        • Scalable API Development (Node.js, Python, Django) </p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md blog-div mb-3 m-md-2">
+                            <div class="div-content">
+                                <a href="{% url 'blog' %}"> <img src="static/photo/blog/blog-2.jpg" class="mw-100" alt="blog"> </a>
+                                <span class="date"> ۲۸ آذر </span>
+                                <div>
+                                    <a href="{% url 'blog' %}">
+                                        <h3> what API </h3>
+                                    </a>
+                                    <p>🔹 What I bring to your project:
+                                        • Scalable API Development (Node.js, Python, Django) </p>
+                                    <span> no feed </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- call / contact ما -->
+                <div class="call page-child" id="call">
+                    <div class="row">
+                        <h2> contact <b>  me </b> </h2>
+
+                        <div class="col-12 col-md-6 div-call-form mt-2">
+                            <form>
+                                <input type="text" placeholder="name / family">
+                                <br>
+                                <input type="number" placeholder=" contact">
+                                <br>
+                                <textarea>hi how are you.. </textarea>
+                        </div>
+
+                        <div class="col-12 col-md-6 mt-2 div-call-list">
+                            <ul>
+                                <li>
+                                    phone number: <span> 09908041592 </span>
+                                </li>
+                                <li>
+                                    born: <span> 2003 </span>
+                                </li>
+                                <li>
+                                    email: <span> info@example.com </span>
+                                </li>
+                                <li>
+                                     site: <span> www.myresume.com </span>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <div class="row mt-2 div-blog-submit">
+                        <div class="col">
+                            <button type="submit"> send msg </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!----sidebar-mobile / سایدبار---->
+    <div class="sidebar sidebar-mobile p-0 d-md-none">
+        <div class="div-sidebar-mobile">
+
+            <!--img / عکس-->
+            <div class="img-div mb-3">
+                <img src="static/photo/user.jpg" width="100%">
+            </div>
+
+            <!--navbar / نوار ناوبری-->
+            <div class="navbar-div mb-3">
+                <ul>
+
+                    <div class="d-flex div-menu active-menu" onclick="activePage('#about')">
+                        <i class="fa fa-user"></i>
+                        <li> about me </li>
+                    </div>
+
+                    <div class="d-flex div-menu" onclick="activePage('#resume')">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <li> resume me </li>
+                    </div>
+
+                    <div class="d-flex div-menu" onclick="activePage('#service')">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <li> service </li>
+                    </div>
+
+                    <div class="d-flex div-menu" onclick="activePage('#project')">
+                        <i class="fa-solid fa-cubes-stacked"></i>
+                        <li> portfolio </li>
+                    </div>
+
+                    <div class="d-flex div-menu" onclick="activePage('#blog')">
+                        <i class="fa-solid fa-file-pen"></i>
+                        <li> blog </li>
+                    </div>
+
+                    <div class="d-flex first-child-li div-menu" onclick="activePage('#call')">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <li> contact me </li>
+                    </div>
+
+                </ul>
+            </div>
+
+            <!----setting / setting---->
+            <div class="setting-div">
+
+                <ul>
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                        <div class="d-flex collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseOne">
+                            <div>
+                                <i class="fa fa-gear"></i>
+                            </div>
+                            <li> setting </li>
+                            <i class="fa-solid fa-angle-down down-up-d"></i>
+                        </div>
+                    </div>
+
+                    <!--color / color-->
+                    <div id="flush-collapseOne" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="d-flex accordion-body div-color">
+                            <li>
+                                <p> color </p>
+                                <button class="button-color-style orange" value="orange"> </button>
+                                <button class="button-color-style pink" value="pink"> </button>
+                                <button class="button-color-style purple" value="purple"> </button>
+                                <button class="button-color-style gold" value="gold"> </button>
+                                <button class="button-color-style brown" value="brown"> </button>
+                                <button class="button-color-style red" value="red"> </button>
+                                <button class="button-color-style blue" value="blue"> </button>
+                                <button class="button-color-style green" value="green"> </button>
+                            </li>
+                        </div>
+
+                        <div class="d-flex accordion-body div-color">
+                            <li>
+                                <p> تنظیم دستی color </p>
+                                <div class="d-flex mt-2 div-custom-color">
+                                    <p> color اصلی </p>
+                                    <input type="color" oninput="getColorCodeOne(this.value)" class="custom-color">
+                                </div>
+                                <div class="d-flex mt-2 div-custom-color">
+                                    <p> color فرعی </p>
+                                    <input type="color" oninput="getColorCodeTwo(this.value)" class="custom-color">
+                                </div>
+                            </li>
+                        </div>
+
+                        <!--font / فونت-->
+                        {% comment %} <div class="accordion-body div-color">
+                            <div class="dropdown">
+                                <button class="btn btn-secondary dropdown-toggle" type="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    chose font
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><button class="dropdown-item" value="vazir" style="font-family: 'Vazir';"> وزیر
+                                        </button></li>
+                                    <li><button class="dropdown-item" value="IranSans" style="font-family: 'IranSans';">
+                                            ایران سنس </button></li>
+                                    <li><button class="dropdown-item" value="Shabnam" style="font-family: 'Shabnam';">
+                                            شبنم </button></li>
+                                    <li><button class="dropdown-item" value="Sahel" style="font-family: 'Sahel';"> ساحل
+                                        </button></li>
+                                    <li><button class="dropdown-item" value="yekan" style="font-family: 'Yekan';"> یکان
+                                        </button></li>
+                                    <li><button class="dropdown-item" value="Tanha" style="font-family: 'Tanha';"> تنها
+                                        </button></li>
+                                </ul>
+                            </div>
+
+                        </div> {% endcomment %}
+
+                        <!--RTL - right / راست چین - شب و روز-->
+                        <div class="mt-3 accordion-body">
+                            <li>
+                                <div class="d-flex">
+                                    <div class="p-1 div-night">
+                                        <i class="fa fa-adjust night"></i>
+                                    </div>
+
+                                    <div class="p-1">
+                                        <button class="RTL-E"> LTR </button>
+                                    </div>
+                                </div>
+                            </li>
+                        </div>
+
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <!--btn menu / دکمه meو-->
+    <div class="div-button-sidebar d-md-none">
+        <button class="button-sidebar"> <i class="fa-solid fa-bars"></i> </button>
+    </div>
+
+</body>
+
+
+<!--bootstrap js-->
+<script src="static/bootstrap-5.3.2/js/bootstrap.bundle.min.js"></script>
+<!--fontawesome js-->
+<script src="static/fontawesome/js/all.min.js"></script>
+<!--script-->
+<script src="static/script.js"></script>
+
+
+
+<!-- Mirrored from istgahedandan.ir/rahmani/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 08 Dec 2023 18:00:33 GMT -->
+</html>
